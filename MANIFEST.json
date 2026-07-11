@@ -1,0 +1,45 @@
+{
+  "version": "0.1.0",
+  "files": [
+    {
+      "path": ".gitignore",
+      "bytes": 20,
+      "sha256": "2bdfdb216230559f36faf46907142b8afd478401150f810e1ddaf9a4fdcc656c"
+    },
+    {
+      "path": "README.md",
+      "bytes": 1313,
+      "sha256": "cafa71f078b079f582256cf168aaa6d311a107dc2905b8ad5541603919ac410e"
+    },
+    {
+      "path": "VERSION",
+      "bytes": 6,
+      "sha256": "e9dd8507f4bf0c6f42458e41aea833ad0bd3f6127272335eee9bf4d58541ed67"
+    },
+    {
+      "path": "docs/CLAUDE_RESEARCH_INSTRUCTIONS.md",
+      "bytes": 622,
+      "sha256": "b5be9b9ef28a5d785ccdc88a19e3b612a10502276bf6dcb662594d5165f2b264"
+    },
+    {
+      "path": "knowledge-base/workbook-1/README.md",
+      "bytes": 59561,
+      "sha256": "cd3cea2b114a79aa5fd85d0a50f59b9f2605f1a17880d7121b35b09f75b61483"
+    },
+    {
+      "path": "knowledge-base/workbook-2/README.md",
+      "bytes": 504054,
+      "sha256": "915f9a7c10f3b9bc09f54ee77351b59975a59b189e84602021cad3189700e2b3"
+    },
+    {
+      "path": "source-files/context_engine_data_retrieval_methods.xlsx",
+      "bytes": 99335,
+      "sha256": "36e78c3ebf898ef07e2e9a6ea439d0b63ac3eb8f82474c0b5c22bb0dce45048e"
+    },
+    {
+      "path": "source-files/context_engine_device_capability_matrix.xlsx",
+      "bytes": 24823,
+      "sha256": "2fbdfd9380c3b439ae020a3c26393ec17d10092c3c9414bc3eee76b55e2d69f6"
+    }
+  ]
+}
